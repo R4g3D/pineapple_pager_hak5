@@ -164,8 +164,8 @@ setup() {
         return 1
     fi
     
-    # Ask about skipping individual file review
-    if confirm_dialog "Skip reviewing each file? ($file_count files)"; then
+    # Ask about reviewing each file
+    if ! confirm_dialog "Review each file changed? ($file_count files)"; then
         if confirm_dialog "Overwrite all $file_count touched files with PR contents?"; then
             SKIP_REVIEW=true
         else
