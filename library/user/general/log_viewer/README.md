@@ -79,7 +79,7 @@ You can call the Log Viewer from any other script (like Blue Clues or Counter Sn
 To open a specific log file immediately in **Color Mode**:
 
 ```bash
-/root/payloads/user/general/log_viewer/payload.sh "/root/loot/blue_clues/scan_results.txt" 1
+/root/payloads/user/hak5-general/log_viewer/payload.sh "/root/loot/blue_clues/scan_results.txt" 1
 ```
 
 ### Headless Examples
@@ -89,7 +89,7 @@ Use this to automatically launch the viewer at the end of a script.
 
 ```bash
 # === ADD TO END OF PAYLOAD ===
-VIEWER="/root/payloads/user/general/log_viewer/payload.sh"
+VIEWER="/root/payloads/user/hak5-general/log_viewer/payload.sh"
 
 if [ -f "$VIEWER" ]; then
     # Launch in Parsed/Color Mode (1)
@@ -101,7 +101,7 @@ fi
 
 ```
 # === ADD TO END OF PAYLOAD ===
-VIEWER="/root/payloads/user/general/log_viewer/payload.sh"
+VIEWER="/root/payloads/user/hak5-general/log_viewer/payload.sh"
 
 PROMPT "SCAN COMPLETE
 

@@ -7,7 +7,7 @@
 # --- 1. SETUP ---
 SCRIPT_DIR=$(dirname "$0")
 LOOT_DIR="/root/loot/blue_clues"
-VIEWER_SCRIPT="/root/payloads/user/general/log_viewer/payload.sh"
+VIEWER_SCRIPT="/root/payloads/user/hak5-general/log_viewer/payload.sh"
 
 # --- CONFIG FILES ---
 # Ignore List: Located in the same directory as this script

@@ -58,7 +58,7 @@ PAYLOAD_DIR="$(cd "$(dirname "$SCRIPT_PATH")" && pwd)"
 
 # Fallback if Pager staging breaks path resolution
 if [ ! -f "$PAYLOAD_DIR/captiveportal.php" ]; then
-    PAYLOAD_DIR="/root/payloads/user/interception/goodportal_configure"
+    PAYLOAD_DIR="/root/payloads/user/hak5-interception/goodportal_configure"
     LOG "  Using fallback PAYLOAD_DIR: $PAYLOAD_DIR"
 fi
 
@@ -366,7 +366,7 @@ LOG "  Locating captiveportal.php..."
 
 CANDIDATE_PATHS=(
     "$PAYLOAD_DIR/captiveportal.php"
-    "/root/payloads/user/interception/goodportal_configure/captiveportal.php"
+    "/root/payloads/user/hak5-interception/goodportal_configure/captiveportal.php"
     "./captiveportal.php"
 )
 

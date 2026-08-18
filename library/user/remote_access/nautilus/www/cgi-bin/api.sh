@@ -287,7 +287,7 @@ delete_payload() {
         exit 1
     fi
 
-    if [ "$target_to_delete" = "/root/payloads/user/remote_access/nautilus" ]; then
+    if [ "$target_to_delete" = "/root/payloads/user/hak5-remote-access/nautilus" ]; then
         echo "Content-Type: application/json"
         echo ""
         echo '{"error":"Cannot delete Nautilus"}'
@@ -296,7 +296,7 @@ delete_payload() {
 
     if [ -e "$target_to_delete" ]; then
         rm -rf "$target_to_delete"
-        /root/payloads/user/remote_access/nautilus/build_cache.sh >/dev/null 2>&1
+        /root/payloads/user/hak5-remote-access/nautilus/build_cache.sh >/dev/null 2>&1
         echo "Content-Type: application/json"
         echo ""
         echo '{"status":"deleted","path":"'"$target_to_delete"'"}'
@@ -1135,7 +1135,7 @@ install_github() {
             sse_msg "cyan" "[Install] Location: $target_path"
             rm -rf "$INSTALL_DIR"
             rm -f /tmp/nautilus_install_target
-            /root/payloads/user/remote_access/nautilus/build_cache.sh >/dev/null 2>&1
+            /root/payloads/user/hak5-remote-access/nautilus/build_cache.sh >/dev/null 2>&1
             printf 'event: done\ndata: {"status":"success","path":"%s","name":"%s"}\n\n' "$target_path" "$payload_name"
         else
             sse_msg "red" "[Install] Failed to download ringtone"
@@ -1392,7 +1392,7 @@ install_github() {
     sse_msg "cyan" "[Install] Location: $target_path"
     sse_msg "cyan" "[Install] Files: $download_count downloaded, $download_errors errors"
 
-    /root/payloads/user/remote_access/nautilus/build_cache.sh >/dev/null 2>&1
+    /root/payloads/user/hak5-remote-access/nautilus/build_cache.sh >/dev/null 2>&1
 
     printf 'event: done\ndata: {"status":"success","path":"%s","name":"%s"}\n\n' "$target_path" "$payload_name"
 }
@@ -1518,7 +1518,7 @@ install_pr() {
             sse_msg "cyan" "[Install] Location: $target_path"
             rm -rf "$INSTALL_DIR"
             rm -f /tmp/nautilus_install_target
-            /root/payloads/user/remote_access/nautilus/build_cache.sh >/dev/null 2>&1
+            /root/payloads/user/hak5-remote-access/nautilus/build_cache.sh >/dev/null 2>&1
             printf 'event: done\ndata: {"status":"success","path":"%s","name":"%s"}\n\n' "$target_path" "$payload_name"
         else
             sse_msg "red" "[Install] Failed to download ringtone"
@@ -1784,7 +1784,7 @@ install_pr() {
     sse_msg "cyan" "[Install] Location: $target_path"
     sse_msg "cyan" "[Install] Files: $download_count downloaded, $download_errors errors"
 
-    /root/payloads/user/remote_access/nautilus/build_cache.sh >/dev/null 2>&1
+    /root/payloads/user/hak5-remote-access/nautilus/build_cache.sh >/dev/null 2>&1
 
     printf 'event: done\ndata: {"status":"success","path":"%s","name":"%s"}\n\n' "$target_path" "$payload_name"
 }
@@ -2787,7 +2787,7 @@ case "$action" in
     delete_payload) require_auth; delete_payload "$rpath" ;;
     view_source) require_auth; view_source "$rpath" ;;
     respond) require_auth; respond "$response" ;;
-    refresh) require_auth; /root/payloads/user/remote_access/nautilus/build_cache.sh; echo "Content-Type: application/json"; echo ""; echo '{"status":"refreshed"}' ;;
+    refresh) require_auth; /root/payloads/user/hak5-remote-access/nautilus/build_cache.sh; echo "Content-Type: application/json"; echo ""; echo '{"status":"refreshed"}' ;;
     wifi_status) require_auth; wifi_status ;;
     wifi_scan) require_auth; wifi_scan ;;
     wifi_connect) require_auth; wifi_connect "$wifi_ssid" "$wifi_password" "$wifi_encryption" "$wifi_bssid" ;;

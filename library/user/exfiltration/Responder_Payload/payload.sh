@@ -7,7 +7,7 @@
 ############################
 # Configuration
 ############################
-RESPONDER_DIR="/root/payloads/user/exfiltration/Responder_Payload/responder"
+RESPONDER_DIR="/root/payloads/user/hak5-exfiltration/Responder_Payload/responder"
 LOOTDIR="/root/loot/responder"
 SESSION_DIR="$LOOTDIR/session_$(date +%Y%m%d_%H%M%S)"
 INTERFACE="wlan0cli"
@@ -47,7 +47,7 @@ done
 ############################
 if [ ! -d "$RESPONDER_DIR" ] || [ ! -f "$RESPONDER_DIR/Responder.py" ]; then
     LOG red "Responder not found!"
-    LOG red "Please place the included Responder tool in /root/payloads/user/exfiltration/Responder_Payload and try again"
+    LOG red "Please place the included Responder tool in /root/payloads/user/hak5-exfiltration/Responder_Payload and try again"
     exit 1
 else
     LOG green "Responder already present."

@@ -9,7 +9,7 @@ LOOT_DIR="/root/loot/bluetooth"
 SCAN_DURATION=90       # 1.5 minutes
 DATE_FMT="+%Y-%m-%d_%H-%M-%S"
 HOSTNAME="$(hostname)"
-LOG_VIEWER="/root/payloads/user/general/log_viewer/payload.sh"
+LOG_VIEWER="/root/payloads/user/hak5-general/log_viewer/payload.sh"
 
 mkdir -p "$LOOT_DIR"
 

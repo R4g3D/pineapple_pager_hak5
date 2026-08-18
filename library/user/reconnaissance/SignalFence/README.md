@@ -99,11 +99,11 @@ git clone https://github.com/4cidburnn/SignalFence
 Connect your computer to the Pager's WiFi AP, then:
 ```bash
 # Create the directory on the Pager
-ssh root@172.16.52.1 "mkdir -p /mmc/root/payloads/user/reconnaissance/SignalFence"
+ssh root@172.16.52.1 "mkdir -p /mmc/root/payloads/user/hak5-reconnaissance/SignalFence"
 
 # Upload both files
-scp SignalFence/payload.sh root@172.16.52.1:/mmc/root/payloads/user/reconnaissance/SignalFence/
-scp SignalFence/README.md  root@172.16.52.1:/mmc/root/payloads/user/reconnaissance/SignalFence/
+scp SignalFence/payload.sh root@172.16.52.1:/mmc/root/payloads/user/hak5-reconnaissance/SignalFence/
+scp SignalFence/README.md  root@172.16.52.1:/mmc/root/payloads/user/hak5-reconnaissance/SignalFence/
 ```
 
 > **Note:** The Pager's default IP is `172.16.52.1` and SSH password is `hak5pineapple` unless changed.

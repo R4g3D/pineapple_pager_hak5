@@ -1,4 +1,4 @@
-#!/usr/bin
+#!/bin/bash
 
 # Title:  Pager_keystrokes
 # Author: spywill
@@ -6,11 +6,11 @@
 # Version: 1.3
 
 trap 'exit' INT TERM EXIT
-quack_payload="/mmc/root/payloads/user/remote_access/Pager_quack/payload.sh"
+quack_payload="/mmc/root/payloads/user/hak5-remote-access/Pager_quack/payload.sh"
 remote_file="/root/loot/croc_char.log"
-PASS_FILE="/mmc/root/payloads/user/remote_access/Pager_keystrokes/croc_passwd.txt"
-CROC_IP_FILE="/mmc/root/payloads/user/remote_access/Pager_keystrokes/croc_IP.txt"
-chmod 777 /mmc/root/payloads/user/remote_access/Pager_keystrokes
+PASS_FILE="/mmc/root/payloads/user/hak5-remote-access/Pager_keystrokes/croc_passwd.txt"
+CROC_IP_FILE="/mmc/root/payloads/user/hak5-remote-access/Pager_keystrokes/croc_IP.txt"
+chmod 777 /mmc/root/payloads/user/hak5-remote-access/Pager_keystrokes
 mkdir -p /root/loot/Croc_keystrokes
 SAVE_KEYSTROKE="/root/loot/Croc_keystrokes/KeyCroc_Keystrokes.txt"
 

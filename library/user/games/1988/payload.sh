@@ -13,10 +13,10 @@ LISTENER_SOURCE="$SOURCE_DIR/listener.sh"
 # 2. Fallback: If not found, check the standard user payload path
 if [ ! -f "$LISTENER_SOURCE" ]; then
     # Common location for user games
-    FALLBACK_PATH="/root/payloads/user/games/1988/listener.sh"
+    FALLBACK_PATH="/root/payloads/user/hak5-games/1988/listener.sh"
     if [ -f "$FALLBACK_PATH" ]; then
         LISTENER_SOURCE="$FALLBACK_PATH"
-        SOURCE_DIR="/root/payloads/user/games/1988"
+        SOURCE_DIR="/root/payloads/user/hak5-games/1988"
     else
         # 3. Fallback: Check if we are running FROM the mmc (manual install case)
         FALLBACK_MMC="/mmc/root/1988/listener.sh"

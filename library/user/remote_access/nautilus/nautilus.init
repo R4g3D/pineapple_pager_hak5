@@ -4,7 +4,7 @@ START=99
 STOP=10
 USE_PROCD=1
 
-NAUTILUS_DIR="/root/payloads/user/remote_access/nautilus"
+NAUTILUS_DIR="/root/payloads/user/hak5-remote-access/nautilus"
 WEB_DIR="$NAUTILUS_DIR/www"
 PORT=8888
 PID_FILE="/tmp/nautilus.pid"

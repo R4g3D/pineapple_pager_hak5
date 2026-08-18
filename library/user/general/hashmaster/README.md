@@ -18,7 +18,7 @@ Your WiFi Pineapple Pager is great at collecting handshakes - but which ones are
 
 ## 📦 Installation
 
-1. Copy `hashmaster/` to `/root/payloads/user/general/`
+1. Copy `hashmaster/` to `/root/payloads/user/hak5-general/`
 2. Run the payload - it will offer to install the alert handler automatically
 3. Configure alert preferences in `hashmaster.sh`
 

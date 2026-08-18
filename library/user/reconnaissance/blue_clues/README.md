@@ -68,5 +68,5 @@ You can call the Log Viewer from this payload (or others) using the following ar
 
 **Example Call:**
 ```bash
-/root/payloads/user/general/log_viewer/payload.sh "/root/loot/blue_clues/scan.txt" 1
+/root/payloads/user/hak5-general/log_viewer/payload.sh "/root/loot/blue_clues/scan.txt" 1
 ```

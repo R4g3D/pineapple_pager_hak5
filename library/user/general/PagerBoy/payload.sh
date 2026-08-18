@@ -7,7 +7,7 @@
 # --- CONFIGURATION ---
 TARGET_FILE="/pineapple/ui/index.html"
 BACKUP_FILE="/pineapple/ui/index.html.original"
-PAYLOAD_DIR="/root/payloads/user/general/PagerBoy"
+PAYLOAD_DIR="/root/payloads/user/hak5-general/PagerBoy"
 MOBILE_FILE="$PAYLOAD_DIR/index.html"
 
 # --- HELPER FUNCTIONS ---

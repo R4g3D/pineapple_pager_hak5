@@ -8,7 +8,7 @@
 
 
 # -------- directory variables ----------
-DCCONTROL_DIR="/root/payloads/user/remote_access/pagecord"
+DCCONTROL_DIR="/root/payloads/user/hak5-remote-access/pagecord"
 DCCONTROL_LOOT_DIR="/root/loot/dc_control"
 SESSION_DIR="$DCCONTROL_LOOT_DIR/session_$(date +%Y%m%d_%H%M%S)"
 ENV_FILE="$DCCONTROL_DIR/.env"

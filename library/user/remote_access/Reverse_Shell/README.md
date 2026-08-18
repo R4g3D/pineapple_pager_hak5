@@ -34,9 +34,9 @@ framework and uses `sshpass` for non-interactive authentication.
 
 ## Stored Credential Paths
 
-/mmc/root/payloads/user/remote_access/Reverse_Shell/remote_host_name.txt\
-/mmc/root/payloads/user/remote_access/Reverse_Shell/remote_host_IP.txt\
-/mmc/root/payloads/user/remote_access/Reverse_Shell/remote_host_passwd.txt
+/mmc/root/payloads/user/hak5-remote-access/Reverse_Shell/remote_host_name.txt\
+/mmc/root/payloads/user/hak5-remote-access/Reverse_Shell/remote_host_IP.txt\
+/mmc/root/payloads/user/hak5-remote-access/Reverse_Shell/remote_host_passwd.txt
 
 ------------------------------------------------------------------------
 

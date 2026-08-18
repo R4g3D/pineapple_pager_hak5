@@ -10,7 +10,7 @@
 #############################
 LOOTDIR="/root/loot/osint"
 SESSION_DIR="$LOOTDIR/session_$(date +%Y%m%d_%H%M%S)"
-SCRIPT_DIR="/root/payloads/user/reconnaissance/OSINT-U-Asked"
+SCRIPT_DIR="/root/payloads/user/hak5-reconnaissance/OSINT-U-Asked"
 SITES_JSON="$SCRIPT_DIR/data.json"
 mkdir -p "$SESSION_DIR"
 

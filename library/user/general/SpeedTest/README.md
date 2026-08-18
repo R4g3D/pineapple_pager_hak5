@@ -42,7 +42,7 @@
 
 ## Installation
 
-1. Copy the `SpeedTest` & `SpeedTest_Config` payload folders to your Pager's `/root/payloads/user/general` directory
+1. Copy the `SpeedTest` & `SpeedTest_Config` payload folders to your Pager's `/root/payloads/user/hak5-general` directory
 2. The payload automatically downloads `speedtest-cli` on first run if not present
 3. No additional dependencies required (single-file Python script installation)
 

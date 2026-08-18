@@ -14,7 +14,7 @@ save to payload folder (ALL_PASSWORDS)
 press any button to continue"
 
 # Base folder and subfolder
-BASE_FOLDER="/mmc/root/payloads/user/general/Password_Generator"
+BASE_FOLDER="/mmc/root/payloads/user/hak5-general/Password_Generator"
 SAVE_FOLDER="$BASE_FOLDER/ALL_PASSWORDS"
 mkdir -p "$SAVE_FOLDER"
 

@@ -364,7 +364,7 @@ Instead of polling for updates, Nautilus uses SSE for efficient real-time stream
 
 1. Copy the `nautilus` folder to your Pager:
    ```
-   /root/payloads/user/general/nautilus/
+   /root/payloads/user/hak5-general/nautilus/
    ```
 
 2. The payload will appear in the Pager's menu under **Remote Access**.

@@ -1,4 +1,4 @@
-#!/usr/bin
+#!/bin/bash
 
 # Title:  Pager_quack
 # Author: spywill
@@ -6,11 +6,11 @@
 # Version: 1.3
 
 trap 'exit 0' INT TERM EXIT
-quack_file="/mmc/root/payloads/user/remote_access/Pager_quack/Quack.txt"
-keystroke_payload="/mmc/root/payloads/user/remote_access/Pager_keystrokes/payload.sh"
-PASS_FILE="/mmc/root/payloads/user/remote_access/Pager_quack/croc_passwd.txt"
-CROC_IP_FILE="/mmc/root/payloads/user/remote_access/Pager_quack/croc_IP.txt"
-chmod 777 /mmc/root/payloads/user/remote_access/Pager_quack
+quack_file="/mmc/root/payloads/user/hak5-remote-access/Pager_quack/Quack.txt"
+keystroke_payload="/mmc/root/payloads/user/hak5-remote-access/Pager_keystrokes/payload.sh"
+PASS_FILE="/mmc/root/payloads/user/hak5-remote-access/Pager_quack/croc_passwd.txt"
+CROC_IP_FILE="/mmc/root/payloads/user/hak5-remote-access/Pager_quack/croc_IP.txt"
+chmod 777 /mmc/root/payloads/user/hak5-remote-access/Pager_quack
 
 PROMPT "Title: Pager_quack
 Description: Send QUACK command to your keycroc from wifi pineapple pager

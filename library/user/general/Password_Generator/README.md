@@ -24,7 +24,7 @@ All generated passwords are stored in a dedicated folder for easy retrieval.
 ## 📂 Folder Structure
 
 ```
-/mmc/root/payloads/user/general/Password_Generator/
+/mmc/root/payloads/user/hak5-general/Password_Generator/
 │
 ├── Password_Generator.sh
 └── ALL_PASSWORDS/
@@ -87,7 +87,7 @@ Special:   !"#$%&'()*+,-./:;<=>?@[\]^_`{|}~
 6. The password is **saved to a `.txt` file** in:
 
 ```
-/mmc/root/payloads/user/general/Password_Generator/ALL_PASSWORDS/
+/mmc/root/payloads/user/hak5-general/Password_Generator/ALL_PASSWORDS/
 ```
 
 7. The generated password is displayed to the user.

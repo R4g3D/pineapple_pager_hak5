@@ -11,7 +11,7 @@ ALERT_PAYLOAD_VERSION="1.3.1"
 DB_FILE="/root/hashmaster.db"
 
 # Source shared functions and variables
-HSMANAGER="/root/payloads/user/general/hashmaster/hashmaster.sh"
+HSMANAGER="/root/payloads/user/hak5-general/hashmaster/hashmaster.sh"
 if [ -f "$HSMANAGER" ]; then
     . "$HSMANAGER"
 else

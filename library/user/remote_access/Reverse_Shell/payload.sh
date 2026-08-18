@@ -15,9 +15,9 @@ remote port-8080 and local port-1471
 
 press any button to continue"
 
-REMOTE_HOST_PASSWD="/mmc/root/payloads/user/remote_access/Reverse_Shell/remote_host_passwd.txt"
-REMOTE_HOST_NAME="/mmc/root/payloads/user/remote_access/Reverse_Shell/remote_host_name.txt"
-REMOTE_HOST_IP="/mmc/root/payloads/user/remote_access/Reverse_Shell/remote_host_IP.txt"
+REMOTE_HOST_PASSWD="/mmc/root/payloads/user/hak5-remote-access/Reverse_Shell/remote_host_passwd.txt"
+REMOTE_HOST_NAME="/mmc/root/payloads/user/hak5-remote-access/Reverse_Shell/remote_host_name.txt"
+REMOTE_HOST_IP="/mmc/root/payloads/user/hak5-remote-access/Reverse_Shell/remote_host_IP.txt"
 
 # Checking if SSHPASS is installed
 if opkg list-installed | grep -q "sshpass"; then

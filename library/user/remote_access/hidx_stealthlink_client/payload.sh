@@ -1,4 +1,3 @@
-
 #!/bin/bash
 # Title: HIDX Stealthlink
 # Author: spencershepard (GRIMM)
