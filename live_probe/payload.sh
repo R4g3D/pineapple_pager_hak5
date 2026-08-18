@@ -22,7 +22,7 @@ WEBHOOK_BATCH_SIZE=5
 WEBHOOK_ENABLED=false
 
 # Load config file if exists
-CONFIG_FILE="/root/payloads/user/reconnaissance/live_probe/client_probe_mon.conf"
+CONFIG_FILE="/root/payloads/user/hak5-reconnaissance/live_probe/client_probe_mon.conf"
 [ -f "$CONFIG_FILE" ] && source "$CONFIG_FILE"
 
 # Prevent multiple instances

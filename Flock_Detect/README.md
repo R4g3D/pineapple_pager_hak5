@@ -22,7 +22,7 @@ The scanner runs continuously until you press the Pager's cancel button. All det
 Copy the payload directory to your Pager via SCP:
 
 ```bash
-scp -r flock_you root@172.16.52.1:/root/payloads/user/reconnaissance/
+scp -r flock_you root@172.16.52.1:/root/payloads/user/hak5-reconnaissance/
 ```
 
 The directory should contain:

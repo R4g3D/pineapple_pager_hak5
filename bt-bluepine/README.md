@@ -5,7 +5,7 @@ Bluetooth Device Detection & Hunting Suite. Detection Scanner, Jammer Locator, T
 
 To install/run, copy the "bt-bluepine" folder with "include" subfolder to the folder of your choice on the pager in "/mmc/root/payloads/user/" and run "BluePine".
 
-Ex. "/mmc/root/payloads/user/reconnaissance/bt-bluepine" would put "BluePine" under the "Reconnaissance" menu.
+Ex. "/mmc/root/payloads/user/hak5-reconnaissance/bt-bluepine" would put "BluePine" under the "Reconnaissance" menu.
 
 On first run it will run through an automated install for dependency "evtest" which monitors the pagers input buttons for pausing/stopping infinite scans, and "GNU grep" for more efficient pattern matching.  After dependencies are checked/installed, ringtones will be verified and copied if they do not exist.  When dependencies and ringtones are met, you will reach the BluePine menu and these items will be checked silently each start of the app without being prompted again.  It's tested on Pager Firmware 1.0.8+ and should work on all future versions. 
 

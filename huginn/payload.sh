@@ -621,8 +621,8 @@ $final_report"
 # Offer to view results
 DIALOG_RESULT=$(CONFIRMATION_DIALOG "View correlation report?")
 if [ "$DIALOG_RESULT" = "1" ]; then
-    if [ -f "/root/payloads/user/general/log_viewer/payload.sh" ]; then
-        /root/payloads/user/general/log_viewer/payload.sh "$final_report"
+    if [ -f "/root/payloads/user/hak5-general/log_viewer/payload.sh" ]; then
+        /root/payloads/user/hak5-general/log_viewer/payload.sh "$final_report"
     else
         # Fallback: display in LOG
         while IFS= read -r line; do

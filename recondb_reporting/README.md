@@ -33,13 +33,13 @@ opkg update && opkg install sqlite3-cli
 
 ```bash
 # Create payload directory
-mkdir -p /root/payloads/user/reconnaissance/recon_db_reporting
+mkdir -p /root/payloads/user/hak5-reconnaissance/recon_db_reporting
 
 # Copy payload to device from workstation
-scp payload.sh root@172.16.42.1:/root/payloads/user/reconnaissance/recon_db_reporting/payload.sh
+scp payload.sh root@172.16.42.1:/root/payloads/user/hak5-reconnaissance/recon_db_reporting/payload.sh
 
 # Make executable
-ssh root@172.16.42.1 'chmod +x /root/payloads/user/reconnaissance/recon_db_reporting/payload.sh'
+ssh root@172.16.42.1 'chmod +x /root/payloads/user/hak5-reconnaissance/recon_db_reporting/payload.sh'
 ```
 
 ---
@@ -60,7 +60,7 @@ sed -i 's/^operator=.*/operator="Digs"/' payload.sh
 Or edit directly with vi:
 
 ```bash
-vi /root/payloads/user/reconnaissance/recon_db_reporting/payload.sh
+vi /root/payloads/user/hak5-reconnaissance/recon_db_reporting/payload.sh
 ```
 
 The three lines are near the top right after the preflight block and are clearly labeled.

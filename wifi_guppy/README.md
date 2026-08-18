@@ -90,7 +90,7 @@ Ch 133 █ (1)
 
 1. Copy the `wifi_guppy` folder into:
    ```
-   /root/payloads/user/reconnaissance/
+   /root/payloads/user/hak5-reconnaissance/
    ```
 
 2. The payload will appear in the Pager's payload menu under Reconnaissance.

@@ -10,7 +10,7 @@ USB_ETH_ID="0bda:8152"
 LOOT_DIR="/root/loot/ethernet_nmap"
 TIMESTAMP=$(date +%F_%H%M%S)
 LOOT_FILE="$LOOT_DIR/ethernet_nmap_$TIMESTAMP.txt"
-LOG_VIEWER="/root/payloads/user/general/log_viewer/payload.sh"
+LOG_VIEWER="/root/payloads/user/hak5-general/log_viewer/payload.sh"
 
 LOG blue "Starting Ethernet NMAP Recon"
 LOG green "------------------------------"
