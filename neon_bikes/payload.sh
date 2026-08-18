@@ -5,7 +5,7 @@
 # Version: 1.3
 # Category: Games
 
-PAYLOAD_DIR="/root/payloads/user/games/neon_bikes"
+PAYLOAD_DIR="/root/payloads/user/hak5-games/neon_bikes"
 LOG_FILE="/tmp/neon_bikes.log"
 
 cd "$PAYLOAD_DIR" || { LOG "ERROR: $PAYLOAD_DIR not found"; exit 1; }

@@ -10,7 +10,7 @@ REPO="hak5/wifipineapplepager-payloads"
 REMOTE_URL="https://github.com/${REPO}.git"
 PR="130"
 DEST_ROOT="/root/payloads"
-PAYLOAD_DIR="/root/payloads/user/games/doom"
+PAYLOAD_DIR="/root/payloads/user/hak5-games/doom"
 
 player="PagerGuy"
 PAYLOAD_CONFIG="${_PAYLOAD_HOME}/payload.cfg"
@@ -88,7 +88,7 @@ prepare_doom() {
         LOG red "ERROR: doomgeneric not found"
         exit 1
     }
-    chmod +x /root/payloads/user/games/doom/doomgeneric
+    chmod +x /root/payloads/user/hak5-games/doom/doomgeneric
 
     WAD_FILE=$(ls "$PAYLOAD_DIR"/*.wad 2>/dev/null | head -1)
     [ -z "$WAD_FILE" ] && {
@@ -118,7 +118,7 @@ launch_single_player() {
     stop_spinner
     sleep 0.5
 
-    /root/payloads/user/games/doom/doomgeneric -iwad "$WAD_FILE" >/tmp/doom.log 2>&1
+    /root/payloads/user/hak5-games/doom/doomgeneric -iwad "$WAD_FILE" >/tmp/doom.log 2>&1
 
     restore_services
     LOG "DOOM exited. Press any button..."
@@ -137,7 +137,7 @@ launch_deathmatch_game() {
     stop_spinner
     sleep 0.5
 
-    /root/payloads/user/games/doom/doomgeneric \
+    /root/payloads/user/hak5-games/doom/doomgeneric \
         -iwad "$WAD_FILE" \
         -name "$player" \
         -warp 1 "$map" \

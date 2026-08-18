@@ -17,7 +17,7 @@ Light cycle arena game for the Hak5 WiFi Pineapple Pager. Race your neon trail a
 ## Install
 
 ```bash
-scp -r neon_bikes/ root@172.16.52.1:/root/payloads/user/games/
+scp -r neon_bikes/ root@172.16.52.1:/root/payloads/user/hak5-games/
 ```
 
 Then launch from the Pager payload menu under **Games > Neon Bikes**.
