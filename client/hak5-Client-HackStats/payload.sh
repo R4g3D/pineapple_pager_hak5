@@ -1,5 +1,5 @@
 #!/bin/bash
-# Title: Client HackStats
+# Title: Hak5 - Client HackStats
 # Author: Unit981
 # Description: Get handshake and pcap stats for selected client
 # Version: 1.1

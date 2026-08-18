@@ -1,5 +1,5 @@
 #!/bin/bash
-# Title: Connect to 2.4GHz AP
+# Title: Hak5 - Connect to 2.4GHz AP
 # Author: spencershepard (GRIMM)
 # Description: Connect to selected 2.4GHz access point via Recon with SSID and password memory
 # Version: 1.0

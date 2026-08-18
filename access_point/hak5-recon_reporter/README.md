@@ -29,12 +29,12 @@ Copy the payload directory to your Pager:
 
 ```bash
 scp -r library/recon/access_point/recon_reporter root@172.16.42.1:/root/payloads/recon/access_point/
-chmod +x /root/payloads/recon/access_point/recon_reporter/payload
+chmod +x /root/payloads/recon/access_point/hak5-recon_reporter/payload
 ```
 
 ## Configuration
 
-Edit `/root/payloads/recon/access_point/recon_reporter/payload`:
+Edit `/root/payloads/recon/access_point/hak5-recon_reporter/payload`:
 
 - `INTERACTIVE_CONFIG`: Prompt for runtime options
 - `SAVE_CONFIG`: Persist options via `PAYLOAD_SET_CONFIG`

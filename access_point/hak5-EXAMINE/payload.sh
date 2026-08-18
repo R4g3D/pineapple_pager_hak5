@@ -1,5 +1,5 @@
 #!/bin/bash
-# Title:       EXAMINE
+# Title:       Hak5 - EXAMINE
 # Description: Set the pager to monitor a target AP channel or BSSID. Options for manual entry and reset to default.
 # Author:      Septumus
 # Version:     1.0

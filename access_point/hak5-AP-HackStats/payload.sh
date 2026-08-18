@@ -1,5 +1,5 @@
 #!/bin/bash
-# Title: Targeted AP HackStats
+# Title: Hak5 - Targeted AP HackStats
 # Author: Unit981
 # Description: Get handshake and pcap stats for selected AP
 # Version: 1.1

@@ -1,5 +1,5 @@
 #!/bin/bash
-# Title: Recon Device Hunter 
+# Title: Hak5 - Recon Device Hunter
 # Description: Auto-hunt a selected AP from Recon and display SSID
 # Author: RocketGod + Notorious Squirrel (sidekick)
 # Version: 1.0

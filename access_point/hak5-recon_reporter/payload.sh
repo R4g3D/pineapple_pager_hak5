@@ -1,5 +1,5 @@
 #!/bin/bash
-# Title: Recon Reporter
+# Title: Hak5 - Recon Reporter
 # Author: sinX + Codex
 # Description: Generate structured recon reports (CSV + JSON) for selected APs/clients
 # Version: 1.1

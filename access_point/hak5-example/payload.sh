@@ -1,5 +1,5 @@
 #!/bin/bash
-# Title: Targeted AP Example
+# Title: Hak5 - Targeted AP Example
 # Author: Korben
 # Description: Simple example logging selected AP info to payload log
 # Version: 1.0

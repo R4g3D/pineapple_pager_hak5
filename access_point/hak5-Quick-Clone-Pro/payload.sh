@@ -1,6 +1,6 @@
 #!/bin/bash
 # ============================================================================
-# Title: Quick Clone Pro
+# Title: Hak5 - Quick Clone Pro
 # Description: Clone AP with SSID + MAC, persistent Open AP configuration
 # Author: Aitema-GmbH
 # Version: 2.0
