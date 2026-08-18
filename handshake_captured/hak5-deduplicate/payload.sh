@@ -1,5 +1,5 @@
 #!/bin/bash
-# Title: Deduplicate Handshakes
+# Title: Hak5 - Deduplicate Handshakes
 # Author: Unit981
 # Description: Updated alerting on handshake capture, will check for duplicate handshakes for the AP MAC, and is currently set to drop the duplicate handshakes & associated PCAP's to keep things clean.
 # Version: 1.0

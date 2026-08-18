@@ -1,5 +1,5 @@
 #!/bin/bash
-# Title: Example Client Connected Alert
+# Title: Hak5 - Example Client Connected Alert
 # Description: Alert human readable summary
 # Author: Hak5Darren
 # Version: 1.0

@@ -1,5 +1,5 @@
 #!/bin/bash
-# Title: HandyShake - Enhanced Handshake Capture Alert
+# Title: Hak5 - HandyShake - Enhanced Handshake Capture Alert
 # Author: curtthecoder - github.com/curthayman
 # Description: Comprehensive handshake alert with visual/tactile feedback, vendor lookup, and detailed logging
 # Version: 1.1

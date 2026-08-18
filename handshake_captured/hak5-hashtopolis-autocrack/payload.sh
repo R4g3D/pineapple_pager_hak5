@@ -1,5 +1,5 @@
 #!/bin/bash
-# Title: Hashtopolis Handshake Upload
+# Title: Hak5 - Hashtopolis Handshake Upload
 # Description: Automatically uploads captured handshakes to Hashtopolis server via API
 # Author: Huntz
 # Contributor: PanicAcid (Added Hash deduplication check to prevent the Payload uploading multiples of the same handshake)

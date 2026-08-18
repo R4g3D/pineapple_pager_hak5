@@ -1,5 +1,5 @@
 #!/bin/bash
-# Title: Device Profiler
+# Title: Hak5 - Device Profiler
 # Description: Profile connected devices via OUI lookup, detect randomized MACs, track unique clients with CSV/JSON logging
 # Author: z3r0l1nk
 # Version: 2.1

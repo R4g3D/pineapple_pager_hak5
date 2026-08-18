@@ -1,5 +1,5 @@
 #!/bin/bash
-# Title: Example Deauth Flood Alert
+# Title: Hak5 - Example Deauth Flood Alert
 # Description: Alert human readable summary
 # Author: Hak5Darren
 # Version: 1.0
