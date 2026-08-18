@@ -177,7 +177,7 @@ The payload automatically manages the cron service:
 
 The hash-based detection should prevent this. If it happens:
 1. Clear the hash via the payload menu
-2. Or manually: `rm /root/payloads/user/general/gv_alerts/.last_hash`
+2. Or manually: `rm /root/payloads/user/hak5-general/gv_alerts/.last_hash`
 
 ## Security
 

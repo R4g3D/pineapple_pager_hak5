@@ -99,7 +99,7 @@ Patterns are matched case-insensitively against:
 
 Detections are logged to:
 ```
-/root/payloads/user/general/skimmer_scanner/skimmer_detections.log
+/root/payloads/user/hak5-general/skimmer_scanner/skimmer_detections.log
 ```
 
 ### Log Format

@@ -19,7 +19,7 @@ MIN_QUALITY_RANK=2         #  0=all, 2=PMKID+, 3=M3M4+, 4=M1M2+, 5=M2M3 only
 
 
 # You probably don't want to change anything below here!
-ALERT_PAYLOAD_SRC="/root/payloads/user/general/hashmaster/alert_payload.sh"
+ALERT_PAYLOAD_SRC="/root/payloads/user/hak5-general/hashmaster/alert_payload.sh"
 ALERT_PAYLOAD_DEST="/root/payloads/alerts/handshake_captured/hashmaster/payload.sh"
 ALERT_PAYLOAD_DISABLED="/root/payloads/alerts/handshake_captured/DISABLED.hashmaster/payload.sh"
 

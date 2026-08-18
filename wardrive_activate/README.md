@@ -13,7 +13,7 @@ also stores the GPS baud rate for reuse on future runs.
 - USB GPS receiver (ttyACM* or ttyUSB*)
 
 ## Installation
-1) Copy the `wardrive_activate` folder to `/root/payloads/user/general/`.
+1) Copy the `wardrive_activate` folder to `/root/payloads/user/hak5-general/`.
 
 ## Usage
 1) Run the payload from the Pager UI.

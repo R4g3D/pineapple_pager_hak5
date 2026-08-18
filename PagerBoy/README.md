@@ -52,7 +52,7 @@ Once activated, refresh your browser. You are now undercover!
 ### 🛠️ AGENT INSTRUCTIONS (Simple Setup)
 
 1.  **Copy the Files:** Move the entire `PagerBoy` folder onto your device here:
-    `/root/payloads/user/general/PagerBoy/`
+    `/root/payloads/user/hak5-general/PagerBoy/`
 2.  **Check Your Gear:** Make sure both `payload.sh` and `index.html` are inside that folder.
 3.  **Start the Mission:** Go to your Pager menu and click **PagerBoy**.
 4.  **Activate:** Press the **UP** button.

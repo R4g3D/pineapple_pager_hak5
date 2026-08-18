@@ -1,4 +1,4 @@
-#!/usr/bin
+#!/bin/bash
 
 # Title:  ICMP Alert
 # Author: spywill

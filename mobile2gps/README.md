@@ -17,7 +17,7 @@ mobile2gps creates a bridge between your mobile phone's location data and the Pa
 
 1. Download the payload (using `git clone`, the [ZIP](https://github.com/ryanpohlner/mobile2gps/archive/refs/heads/main.zip), or a payload downloader on the Pager)
 2. [Build](#building) or [download](https://github.com/ryanpohlner/mobile2gps/releases/) the `mobile2gps` server binary and place it in the payload folder
-3. Copy  `payload.sh`, `mobile2gps` (the binary), and `index.html` to `/mmc/root/payloads/user/general/mobile2gps` on your Pager
+3. Copy  `payload.sh`, `mobile2gps` (the binary), and `index.html` to `/mmc/root/payloads/user/hak5-general/mobile2gps` on your Pager
 
 ## <a name="building"></a>Building
 

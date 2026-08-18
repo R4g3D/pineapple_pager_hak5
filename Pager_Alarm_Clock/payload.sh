@@ -1,4 +1,4 @@
-#!/usr/bin
+#!/bin/bash
 
 # Title:  Pager Alarm Clock
 # Author: spywill
