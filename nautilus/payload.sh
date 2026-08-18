@@ -13,8 +13,8 @@
 
 SCRIPT_SOURCE="${BASH_SOURCE[0]:-$0}"
 SCRIPT_DIR="$(cd "$(dirname "$SCRIPT_SOURCE")" 2>/dev/null && pwd)"
-[ -f "$SCRIPT_DIR/www/index.html" ] || SCRIPT_DIR="/root/payloads/user/remote_access/nautilus"
-[ -f "$SCRIPT_DIR/www/index.html" ] || SCRIPT_DIR="/mmc/root/payloads/user/remote_access/nautilus"
+[ -f "$SCRIPT_DIR/www/index.html" ] || SCRIPT_DIR="/root/payloads/user/hak5-remote-access/nautilus"
+[ -f "$SCRIPT_DIR/www/index.html" ] || SCRIPT_DIR="/mmc/root/payloads/user/hak5-remote-access/nautilus"
 WEB_DIR="$SCRIPT_DIR/www"
 PORT=8888
 PID_FILE="/tmp/nautilus.pid"
